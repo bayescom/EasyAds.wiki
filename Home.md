@@ -1,48 +1,37 @@
+# EasyAds
 
-# SDK策略分发JSON生成器使用手册
+![image](http://www.bayescom.com/uploads/20211220/64abaf3c5b0a3a8f243d1d2d2aa1974f.png)
 
-## 1. 添加渠道
+## 项目简介
 
-点击页面上的【+添加渠道】按钮，进行广告渠道的创建。
+欢迎大家使用**EasyAds**
 
-![image](http://www.bayescom.com/uploads/20211221/078aeec51754e5a724e11cf4bac8b3cf.jpg)
+EasyAds是[倍业科技](http://www.bayescom.com/)技术团队研发的一款开源聚合SDK软件，旨在帮助App开发者快速高效的集成市场上主流的广告SDK，赋能开发者流量变现能力。
 
-Step 1. 选择对应的SDK广告渠道，或者手动输入自己定义的渠道名称；
+## 优势
 
-Step 2. 填写SDK渠道的广告位id及应用id参数，并保存；
-
-![image](http://www.bayescom.com/uploads/20211221/78e8d1cf22ba01ed4748050cf930eaf4.jpg)
-
-可通过修改，删除的方式维护广告SDK渠道的配置。
-
-![image](http://www.bayescom.com/uploads/20211221/860fc9b82ea0539a73ab0006fa2b96e9.jpg)
+### 1. 集成简单，开发成本低
+iOS/Android双端均可通过选择性的配置装载不同广告渠道SDK快速集成。开发者无须进行二次开发，直接调用EasyAdsSDK封装的上层接口即可。
 
 
-## 2. 添加策略
-
-点击页面上的【+新建策略】，即可添加策略。
-
-![image](http://www.bayescom.com/uploads/20211221/f6fe41fc1dd4958c3cdb9913e1d21105.jpg)
-
-Step 1. 根据需要添加广告SDK的执行顺序
-
-Step 2. 添加策略的流量权重值，并保存。
-
-![image](http://www.bayescom.com/uploads/20211221/5a4e83755fed820b59c222868e77a896.jpg)
-
-可通过修改，删除的方式维护广告SDK渠道的策略分发配置。
-
-![image](http://www.bayescom.com/uploads/20211221/2bf04355e4a1f7b013d870d234028066.jpg)
-
-## 3. 获取SDK策略配置JSON
-
-完成配置操作后，就可以从右侧的聚合策略配置中获取得到所需要的JSON配置文件了，使用复制按钮可轻松粘贴到你的项目配置中。
-
-![image](http://www.bayescom.com/uploads/20211221/42a66721600ed7ff13a9e0761470b12f.jpg)
+### 2. 集成广泛，可拓展性强
+目前已集成主流的[穿山甲(字节)](https://www.csjplatform.com/union/media/union/download)、[优量汇(腾讯)](https://adnet.qq.com/resource/sdk)、
+[百青藤(百度)](https://union.baidu.com/bqt/#/)、[快手](https://u.kuaishou.com/)，开发者也可以通过自定义SDK渠道来实现其他广告SDK的对接管理。
 
 
-## 合规指南
-合规指南
+### 3. 流量轻松分配，方便快捷管理
+EasyAds通过可配置的方式，对SDK的流量分发实现方便快捷的管理，帮助开发者寻求流量变现的最优解。
+
+
+### 4. 开源，免费，安全
+项目完全开源，不进行任何用户相关信息的获取及上报，开发者可根据自己业务需求进行二次开发。
+
+## 快速接入指引
+
+| 系统     | 代码指引                                                                                                                                                                                                                                                                    |
+|-------- |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| iOS     | [![iOS-github](https://img.shields.io/badge/Github-EasyAds_iOS_v1.0-red.svg)](https://github.com/bayescom/EasyAds-iOS)   [![iOS-gitee](https://img.shields.io/badge/Gitee-EasyAds_iOS_v1.0-orange.svg)](https://gitee.com/bayescom/EasyAds-iOS)                         |
+| Android | [![Android-github](https://img.shields.io/badge/Github-EasyAds_Android_v1.0-green.svg)](https://github.com/bayescom/EasyAds-Android)   [![Android-gitee](https://img.shields.io/badge/Gitee-EasyAds_Android_v1.0-blue.svg)](https://gitee.com/bayescom/EasyAds-Android) |
 
 
 ## 技术支持
